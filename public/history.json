@@ -268,5 +268,15 @@
   "floodStories": 5,
   "klci": 1565.4000244140625,
   "usd": 4.1415
+ },
+ {
+  "date": "2026-12-10",
+  "headlines": 222,
+  "negativeShare": 16.2,
+  "warnings": 1,
+  "worstAqi": 128,
+  "floodStories": 5,
+  "klci": 1534.760009765625,
+  "usd": 4.1275
  }
 ]
