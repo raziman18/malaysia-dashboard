@@ -1,5 +1,120 @@
 {
- "sittings": [],
+ "meeting": {
+  "name": "First Meeting",
+  "start": "2027-01-25",
+  "end": "2027-03-04"
+ },
+ "sittings": [
+  {
+   "date": "2027-01-25",
+   "business": "The Royal Address of the Opening of Parliament",
+   "note": "10 am with the Dewan Negara - No afternoon session"
+  },
+  {
+   "date": "2027-01-26",
+   "business": "Motion on the Royal Address"
+  },
+  {
+   "date": "2027-01-27",
+   "business": "Debate on the Royal Address"
+  },
+  {
+   "date": "2027-01-28",
+   "business": "Debate on the Royal Address"
+  },
+  {
+   "date": "2027-02-01",
+   "business": "No Session",
+   "note": "Public holiday - Hari Wilayah Persekutuan"
+  },
+  {
+   "date": "2027-02-02",
+   "business": "No Session",
+   "note": "Public holiday - Hari Wilayah Persekutuan"
+  },
+  {
+   "date": "2027-02-03",
+   "business": "Debate on the Royal Address"
+  },
+  {
+   "date": "2027-02-04",
+   "business": "Debate on the Royal Address"
+  },
+  {
+   "date": "2027-02-08",
+   "business": "No Session",
+   "note": "Public holiday - Chinese New Year"
+  },
+  {
+   "date": "2027-02-09",
+   "business": "No Session",
+   "note": "Public holiday - Chinese New Year"
+  },
+  {
+   "date": "2027-02-10",
+   "business": "Debate on the Royal Address"
+  },
+  {
+   "date": "2027-02-11",
+   "business": "Debate on the Royal Address"
+  },
+  {
+   "date": "2027-02-15",
+   "business": "Answers by the Ministers"
+  },
+  {
+   "date": "2027-02-16",
+   "business": "Answers by the Ministers"
+  },
+  {
+   "date": "2027-02-17",
+   "business": "Answers by the Ministers"
+  },
+  {
+   "date": "2027-02-18",
+   "business": "Answers by the Ministers"
+  },
+  {
+   "date": "2027-02-22",
+   "business": "Bills and other Government matters",
+   "note": "The Senate and House of Representatives sit concurrently"
+  },
+  {
+   "date": "2027-02-23",
+   "business": "Bills and other Government matters",
+   "note": "The Senate and House of Representatives sit concurrently"
+  },
+  {
+   "date": "2027-02-24",
+   "business": "No Session",
+   "note": "Public holiday - Nuzul Al-Quran"
+  },
+  {
+   "date": "2027-02-25",
+   "business": "No Session",
+   "note": "Public holiday - Nuzul Al-Quran"
+  },
+  {
+   "date": "2027-03-01",
+   "business": "Bills and other Government matters",
+   "note": "The Senate and House of Representatives sit concurrently"
+  },
+  {
+   "date": "2027-03-02",
+   "business": "Bills and other Government matters",
+   "note": "The Senate and House of Representatives sit concurrently"
+  },
+  {
+   "date": "2027-03-03",
+   "business": "Bills and other Government matters",
+   "note": "The Senate and House of Representatives sit concurrently"
+  },
+  {
+   "date": "2027-03-04",
+   "business": "Bills and other Government matters",
+   "note": "The Senate and House of Representatives sit concurrently"
+  }
+ ],
  "bills": [
   {
    "code": "D.R.33/2026",
@@ -65,5 +180,5 @@
    "explanation": "This Bill seeks to amend the Adoption Act 1952 (“Act 257”). 2. Clause 1 contains the short title and the provision on the commencement of the proposed Act. 3. Clause 2 seeks to amend section 2 of Act 257 in the definition of “child” to lower the age of child from twenty-one years to eighteen years so as to be consistent with the age limit to apply for citizenship by registration as provided in the Constitution (Amendment) Act 2025 [Act A1752], the age for voting in Malaysia as provided in the Federal Constitution, the definition of child as provided in the Child Act 2001 [Act 611] and the age of majority as provided in the Age of Majority Act 1971 [Act 21]. 4. Clause 3 deals with saving provision."
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
